@@ -21,4 +21,7 @@
 - Kicad (trying to make my own PCB)
 
 ## System Block Diagram
-![image](https://github.com/JulyJun/pes/assets/41910139/181d843c-ab2c-4c3b-925f-3bae5bba5395)
+![image](https://github.com/JulyJun/pes/assets/41910139/4ab119b1-f87a-4aef-a604-8e1424980bce)
+
+## Board State Machine Diagram
+
