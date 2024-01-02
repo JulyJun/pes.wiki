@@ -24,4 +24,5 @@
 ![image](https://github.com/JulyJun/pes/assets/41910139/b69ed3b5-580e-440a-8836-00d65294856e)
 
 ## Board State Machine Diagram
+![image](https://github.com/JulyJun/pes/assets/41910139/28d7c9ff-8549-4234-bc0b-ad21ac6eafc4)
 
