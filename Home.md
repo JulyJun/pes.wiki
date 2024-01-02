@@ -19,4 +19,4 @@ The machine will only turn on with following circumstances
 - [Iteration 4: Design](https://github.com/JulyJun/pes/wiki/Iteration-4:-Design)
 
 ## Video
-[d](https://youtu.be/VAbLKtJx9zQ?si=MEZPj44FYG7fRq6n)
+[video](https://youtu.be/VAbLKtJx9zQ?si=MEZPj44FYG7fRq6n)
