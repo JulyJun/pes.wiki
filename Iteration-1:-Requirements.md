@@ -1,4 +1,4 @@
-## Hardware requirements
+## Specifications
 
 - target humidifier
 - STM 32 board (Nucleo-F103RB)
@@ -14,7 +14,7 @@
 
  * * *
 
-## Software requirements
+## Software Environment
 - CubeIDE (C/C++ - main on/off logics)
 - MySQL (DB)
 - .Net framework (C# - controler)
