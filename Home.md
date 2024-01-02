@@ -15,7 +15,7 @@ The machine will only turn on with following circumstances
 
 - [Iteration 1: Requirements](https://github.com/JulyJun/pes/wiki/Iteration-1:-Requirements)
 - [Iteration 2: Design](https://github.com/JulyJun/pes/wiki/Iteration-2:-Design)
-- Iteration 3: First Implementation
-- Iteration 4: Design
+- [Iteration 3: First Implementation](https://github.com/JulyJun/pes/wiki/Iteration-3:-Requirements)
+- [Iteration 4: Design](https://github.com/JulyJun/pes/wiki/Iteration-4:-Design)
 
 ## Video
