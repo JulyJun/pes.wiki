@@ -20,4 +20,4 @@
 - .Net framework (C# - controler)
 - Kicad (trying to make my own PCB)
 
-## UML Case Design Diagram
+## System Block Diagram
